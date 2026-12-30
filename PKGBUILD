@@ -1,5 +1,5 @@
 pkgname=whats4linux-git
-pkgver=r1449.637382a
+pkgver=r1541.e6aeb78
 pkgrel=1
 pkgdesc='Desktop messaging and calling client built with GTK 4'
 arch=('x86_64')
